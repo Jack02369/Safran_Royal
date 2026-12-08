@@ -1,0 +1,33 @@
+.bouton {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #4b2e19;
+  color: white;
+  transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.bouton:hover {
+  background-color: #e8b923;
+  transform: scale(1.1);
+  transition-duration: 2s;
+}
+
+ /*-----------------------------------------------------------*/
+ 
+ 
+.produit {
+  width: 200px;
+  padding: 15px;
+  border: 2px solid #b8860b;
+  background-color: #fff8e7;
+  transition-duration: 1s;
+}
+
+
+
+.produit:hover {
+  transform: translateY(-8px);
+  color: #ffe9b0;
+  box-shadow: 0 8px 12px #999999;
+  transition: background-color 0.5s ease-in-out, transform 0.5s ease-in-out, color 0.5s ease-in-out;
+}
